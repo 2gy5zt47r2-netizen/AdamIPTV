@@ -1,21 +1,5 @@
 #EXTM3U
+#EXTINF:-1 group-title="España",Lista española TDTChannels
+https://www.tdtchannels.com/lists/tv.m3u
 
-# ESPAÑA
-#EXTINF:-1 group-title="España",La 1
-#EXTINF:-1 group-title="España",Antena 3
-#EXTINF:-1 group-title="España",Telecinco
-#EXTINF:-1 group-title="España",Cuatro
-#EXTINF:-1 group-title="España",La Sexta
 
-# MARRUECOS
-#EXTINF:-1 group-title="Marruecos",2M
-#EXTINF:-1 group-title="Marruecos",Al Aoula
-#EXTINF:-1 group-title="Marruecos",Asadissa
-#EXTINF:-1 group-title="Marruecos",Arryadia
-
-# INFANTILES
-#EXTINF:-1 group-title="Infantiles",Clan
-#EXTINF:-1 group-title="Infantiles",Boing
-
-# NOTICIAS
-#EXTINF:-1 group-title="Noticias",24h
